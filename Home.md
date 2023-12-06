@@ -1,2 +1,5 @@
-[[20.03]]
-[[20.09 release roadmap]]
+Notes on nixcloud-webservices releases on different nixpkgs releases:
+
+* [[20.09 release roadmap]]
+* [[20.03]]
+
